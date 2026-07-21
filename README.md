@@ -1,10 +1,16 @@
 ## Hi there 👋 I'm **Ryan Haack**.
 
-I'm a PMIS Consultant and student working towards my Masters in Computer Science at CU Boulder.
+👨‍💻 About Me
 
-- 🔭 I’m currently working on custom cli tooling
-- 🌱 I’m currently learning computer vision
-- 📫 How to reach me: ryan@haackr.com
+I'm a PMIS consultant and MSCS student who loves building automated utilities and pushing hardware to its limits.
+
+    🔭 Currently working on: Automated embedded electronics and edge computer vision frameworks (like YOLO).
+
+    ⚙️ Tech Stack: Python, TypeScript, Node.js.
+
+    ⚡ Recent Wins: Automating multi-platform CLI build pipelines via GitHub Actions.
+
+    📫 How to reach me: ryan@haackr.com
 
 <!--
 **haackr/haackr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
