@@ -8,6 +8,6 @@ I'm a PMIS consultant and MSCS student who loves building automated utilities an
 
     ⚙️ Tech Stack: Python, TypeScript, Node.js.
 
-    ⚡ Recent Wins: Automating multi-platform CLI build pipelines via GitHub Actions.
+    ⚡ Recent Wins: Collecting training data for fine tuning a YOLO model using a raspberry pi.
 
     📫 How to reach me: ryan@haackr.com
